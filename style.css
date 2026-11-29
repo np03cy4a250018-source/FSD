@@ -1,0 +1,176 @@
+:root {
+  --blue: #0056D2;       
+  --purple: #271066;     
+  --rosy: #CE8483;       
+  --ink: #1F1F1F;        
+  --paper: #FFFFFF;      
+  --blue-tint: #EAF1FC;  
+  --rosy-tint: #F8EDED;  
+  --muted: #555555;
+  --line: #D9D9D9;
+}
+
+*, *::before, *::after { box-sizing:border-box; }
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img, video { max-width:100%; display:block; }
+a {color: var(--blue);}
+h1, h2, h3 {font-weight: 600; margin: 0 0 0.5 rem;}
+h1, h3 {color: var(--purple);}
+h2 {color: var(--purple); border-bottom: 2px solid var(--blue); padding-bottom: 0.3rem; margin-bottom: 1rem;}
+p {margin: 0 0 1rem;}
+
+/*Header and Nav*/
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem 2rem;
+  background: var(--paper);
+  border-bottom: 3px solid var(--blue);
+}
+
+.logo {font-size: 1.5rem; font-weight: 600; text-decoration: none; color: var(--ink);}
+.brand {text-align: left;}
+.logo span {color: var(--blue);}
+.tagline {margin: 0; font-style: italic; color: var(--muted);}
+
+nav {margin-left: auto;}
+.nav-links {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {text-decoration: none; font-weight: 600; padding: 0.25rem 0; color: var(--ink);}
+.nav-links a:hover {color: var(--blue);}
+
+/*Content and Sidebar*/
+
+main {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.content section {margin-bottom: 2.5rem}
+
+/*Intro*/
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: var(--blue-tint);
+  padding: 1.5rem;
+  border:  1px solid var(--line);
+}
+.intro img, .intro-text { flex: 1; min-width:0; }
+
+.author {
+  display: inline-block;
+  margin-top: 1rem; 
+}
+
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  border-radius: 0.6rem;
+}
+.button:hover {background: var(--purple);}
+
+/*Courses*/
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+.card {
+  border: 0.15rem solid var(--blue);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+.card img {height: 300px; width: 100%; object-fit: cover; margin-bottom: 0.8rem;}
+.card:hover {background: var(--blue-tint); border-color: var(--purple);}
+.card a {margin-top: auto; text-decoration: none;}
+
+/*Materials*/
+.materials {padding-left: 1.2rem;}
+.materials li, a {margin-bottom: 0.4rem; font-weight: 600;}
+.materials li a, a {text-decoration: none;}
+
+/*Media*/
+.media-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+figure {margin: 0;}
+figcaption {font-size: 0.85rem; margin-top: 0.4rem; font-style: italic;}
+video {object-fit: cover; width: 100%; height: 600px; background: var(--ink);}
+.audo-box {background: var(--blue-tint); border: 1px solid var(--line); padding: 1rem;}
+audio {width: 100%; margin-bottom: 0.5rem;}0
+
+/*Sidebar*/
+aside {
+  background: var(--rosy-tint);
+  border: 1px solid var(--rosy);
+  padding: 1.2rem;
+  align-self: start;
+}
+aside ul {padding-left: 1.1rem;}
+aside h1. h3 {color: var(--purple);}
+h2 {color: var(--purple); border-bottom-color: var(--rosy); }
+aside h3 {color: var(--purple);}
+
+/*Footer*/
+footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+  background: var(--blue);
+  color: white;
+}
+footer a {color: white;}
+footer h3 {color: white;}
+footer small {grid-column: 1 / -1;}
+
+/*Responsive*/
+@media (max-width: 768px) {
+  .intro {flex-direction: column;}
+  footer {grid-template-columns: 1fr;}
+  .cards {grid-template-columns: 1fr}
+  main {padding: 1rem; grid-template-columns: 1fr;}
+  video {height: 320px;}
+}
+
+@media (max-width: 480px) {
+  .site-header{ flex-direction: column; align-items: center;}
+  main {padding: 1rem; grid-template-columns: 1fr}
+  .cards {grid-template-columns: 1fr}
+  video {height: 320px;}
+}
+
+@media (max-width: 1400px) {
+  video {height: 400px;}
+}
