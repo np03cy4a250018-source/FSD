@@ -127,8 +127,8 @@ main {
 figure {margin: 0;}
 figcaption {font-size: 0.85rem; margin-top: 0.4rem; font-style: italic;}
 video {object-fit: cover; width: 100%; height: 600px; background: var(--ink);}
-.audo-box {background: var(--blue-tint); border: 1px solid var(--line); padding: 1rem;}
-audio {width: 100%; margin-bottom: 0.5rem;}0
+.audio-box {background: var(--blue-tint); border: 1px solid var(--line); padding: 1rem;}
+audio {width: 100%; margin-bottom: 0.5rem;}
 
 /*Sidebar*/
 aside {
@@ -174,3 +174,16 @@ footer small {grid-column: 1 / -1;}
 @media (max-width: 1400px) {
   video {height: 400px;}
 }
+
+main.single {grid-template-columns: 1fr;}
+.course-form {display: flex; flex-direction: column; gap: 0.5rem; max-width: 600px;}
+.course-form label {font-weight: 600;}
+input, select, textarea, button {font: inherit; padding: 0.5rem; border: 1px solid var(--line); border-radius: 0.4rem;}
+button {background: var(--blue); color: #fff; border: 0; cursor: pointer; padding: 0.6rem 1.2rem;}
+button:hover {background: var(--purple);}
+.errors, .error {color: #B00020; background: #FDECEE; border: 1px solid #B00020; padding: 0.8rem 1rem; border-radius: 0.4rem;}
+.errors {list-style: none;}
+.search-form {display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 1.5rem;}
+.pagination {margin-top: 1.5rem;}
+.pagination a {display: inline-block; padding: 0.3rem 0.8rem; border: 1px solid var(--blue); border-radius: 0.4rem;}
+.pagination a.current {background: var(--blue); color: #fff;}
