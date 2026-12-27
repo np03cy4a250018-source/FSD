@@ -45,6 +45,8 @@ p {margin: 0 0 1rem;}
 .logo span {color: var(--blue);}
 .tagline {margin: 0; font-style: italic; color: var(--muted);}
 
+.nav-links li {font-weight: 600;}
+
 nav {margin-left: auto;}
 .nav-links {
   display: flex;

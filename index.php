@@ -1,4 +1,5 @@
 <?php
+require 'session_config.php';
 require __DIR__ . '/connect.php';
 
 $levels  = $pdo->query('SELECT level_id, level_name FROM Levels ORDER BY level_id')->fetchAll();
@@ -75,7 +76,6 @@ require __DIR__ . '/header.php';
               <?php endforeach; ?>
             </select>
             <button type="submit">Search</button>
-            <a href="index.php">Reset</a>
           </form>
 
           <div class="cards">

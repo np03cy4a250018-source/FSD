@@ -25,6 +25,13 @@
           <li><a href="index.php#media">Media</a></li>
           <li><a href="index.php#news">News</a></li>
           <li><a href="#contact">Contact</a></li>
+          <?php if (isset($_SESSION['user_id'])): ?>
+            <li>Hi, <?= htmlspecialchars($_SESSION['username']) ?></li>
+            <li><a href="logout.php">Logout</a></li>
+          <?php else: ?>
+            <li><a href="login.php">Login</a></li>
+            <li><a href="register.php">Register</a></li>
+          <?php endif; ?>
         </ul>
       </nav>
     </header>
